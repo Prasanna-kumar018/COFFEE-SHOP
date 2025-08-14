@@ -1,0 +1,4 @@
+node_modules
+*.env
+coffee_shop_app/node_modules
+coffee_shop_app/*.env
